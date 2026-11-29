@@ -1,0 +1,42 @@
+[
+ {
+  "id": "ben_01_full_of_that_puffco",
+  "start": 9137.6,
+  "end": 9168.15,
+  "hook": "Ben is FULL of that Puffco 😴",
+  "caption": "No sleep, GTA 6 all night, and full of that Puffco 😴💨\n\nW @puffco 💨 #BenDaDonnn #Puffco #GTA6 #GTAVI #GTA6Gameplay #Streamer #FunnyMoments #Gaming",
+  "layout": "ben_auto",
+  "overlay": "campaigns/brett_ben/assets/ben_tag.png",
+  "overlay_y": 1770
+ },
+ {
+  "id": "ben_02_whose_turn_to_dab",
+  "start": 8084.73,
+  "end": 8102.21,
+  "hook": "\"Ain't you supposed to hit the dab every time?\"",
+  "caption": "The dab rule rotates... and he's five behind 💀💨\n\nW @puffco 💨 #BenDaDonnn #Puffco #GTA6 #GTAVI #GTA6Gameplay #Streamer #FunnyMoments #Gaming",
+  "layout": "ben_auto",
+  "overlay": "campaigns/brett_ben/assets/ben_tag.png",
+  "overlay_y": 1770
+ },
+ {
+  "id": "ben_03_puffco_gift_rig",
+  "start": 8143.6,
+  "end": 8181.02,
+  "hook": "The Puffco team gifted Ben a rig 🎁",
+  "caption": "A gift from Rayquan and the Puffco team 🎁 \"I'm already 10 deep\"\n\nW @puffco 💨 #BenDaDonnn #Puffco #GTA6 #GTAVI #GTA6Gameplay #Streamer #FunnyMoments #Gaming",
+  "layout": "ben_auto",
+  "overlay": "campaigns/brett_ben/assets/ben_tag.png",
+  "overlay_y": 1770
+ },
+ {
+  "id": "ben_04_hit_the_puffco_forgot",
+  "start": 9056.38,
+  "end": 9085.1,
+  "hook": "Hit the Puffco... forgot where he was 😵",
+  "caption": "This is GTA 6 with BenDaDonnn and the Puffco 😵💨\n\nW @puffco 💨 #BenDaDonnn #Puffco #GTA6 #GTAVI #GTA6Gameplay #Streamer #FunnyMoments #Gaming",
+  "layout": "ben_auto",
+  "overlay": "campaigns/brett_ben/assets/ben_tag.png",
+  "overlay_y": 1770
+ }
+]
