@@ -1,0 +1,38 @@
+[
+ {
+  "id": "brett_06_looking_buff",
+  "start": 1967.0,
+  "end": 2011.5,
+  "hook": "GTA 6 crew says he's looking BUFF 💪",
+  "caption": "Even the GTA 6 crew noticed the bulk 💪😂\n\nWatch him live: twitch.tv/brettliftsxp\n@brettliftsxp #brettliftsxp #GTA6 #GTAVI #GTA6Gameplay #Streamer #Twitch #Gaming #FunnyMoments #GymTok #GymBro",
+  "layout": "brett",
+  "overlay": "campaigns/brett_ben/assets/brett_banner_620.png",
+  "overlay_y": 1680
+ },
+ {
+  "id": "brett_06_bench_no_barbell",
+  "start": 2109.5,
+  "end": 2147.0,
+  "hook": "GTA 6 gym has a bench with NO barbell 😤",
+  "caption": "A real gym bro inspecting a GTA 6 gym... where's the barbell?! 😤🏋️\n\nWatch him live: twitch.tv/brettliftsxp\n@brettliftsxp #brettliftsxp #GTA6 #GTAVI #GTA6Gameplay #Streamer #Twitch #Gaming #FunnyMoments #GymTok #GymBro",
+  "layout": "brett",
+  "overlay": "campaigns/brett_ben/assets/brett_banner_620.png",
+  "overlay_y": 1680,
+  "fix": [
+   [
+    2109.9,
+    "Gym"
+   ]
+  ]
+ },
+ {
+  "id": "brett_06_comfort_enemy",
+  "start": 3558.0,
+  "end": 3606.0,
+  "hook": "GTA 6 has the most gym bro speech ever 💀",
+  "caption": "\"Sleep is bad for muscle\" 💀 GTA 6 really has a gym bro villain\n\nWatch him live: twitch.tv/brettliftsxp\n@brettliftsxp #brettliftsxp #GTA6 #GTAVI #GTA6Gameplay #Streamer #Twitch #Gaming #FunnyMoments #GymTok #GymBro",
+  "layout": "brett",
+  "overlay": "campaigns/brett_ben/assets/brett_banner_620.png",
+  "overlay_y": 1680
+ }
+]

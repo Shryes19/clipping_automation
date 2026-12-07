@@ -1,0 +1,32 @@
+[
+ {
+  "id": "brett_06_white_wall_camo",
+  "start": 2268.5,
+  "end": 2315.0,
+  "hook": "White guy on a white wall = invisible 😂",
+  "caption": "Guerrilla warfare tactics in GTA 6: white guy on a white wall 😂🧱\n\nWatch him live: twitch.tv/brettliftsxp\n@brettliftsxp #brettliftsxp #GTA6 #GTAVI #GTA6Gameplay #Streamer #Twitch #Gaming #FunnyMoments",
+  "layout": "brett",
+  "overlay": "campaigns/brett_ben/assets/brett_banner_620.png",
+  "overlay_y": 1680
+ },
+ {
+  "id": "brett_06_gymshark_bouncer",
+  "start": 2052.5,
+  "end": 2088.0,
+  "hook": "Gymshark sponsorship loading... then the bouncer 💀",
+  "caption": "Gymshark sponsorship on the way... GTA 6 bouncer said not today 💀\n\nWatch him live: twitch.tv/brettliftsxp\n@brettliftsxp #brettliftsxp #GTA6 #GTAVI #GTA6Gameplay #Streamer #Twitch #Gaming #FunnyMoments #GymTok #GymBro",
+  "layout": "brett",
+  "overlay": "campaigns/brett_ben/assets/brett_banner_620.png",
+  "overlay_y": 1680,
+  "fix": [
+   [
+    2054.4,
+    "Gymshark"
+   ],
+   [
+    2054.6,
+    ""
+   ]
+  ]
+ }
+]
