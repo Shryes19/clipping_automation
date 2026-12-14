@@ -9,3 +9,5 @@ Mixed batch: gym-angle clips (the format that hits 1.2-1.5K views) alternated wi
 6. supoclip/shorts/brett_07_beat_with_toe.mp4
 
 Caption for each is the .txt next to the .mp4. Layout `brett_fn` (facecam left-middle in his Fortnite scene).
+
+7. openshorts/shorts/brett_07_big_and_strong.mp4 (gym, from GTA VOD 2947169562) — added after 6, goes up after the toe reel
