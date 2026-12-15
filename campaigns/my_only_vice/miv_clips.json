@@ -50,5 +50,22 @@
   "zoom": 1.4,
   "hook": "They turned the stage|into Vice City",
   "caption": "Palm trees, neon and a full band playing the GTA VI song 🌴🎷 \"My Only Vice\" with The Weeknd is OUT NOW\n\n🎵 My Only Vice (feat. The Weeknd) by Justice, The Weeknd, out now\nFollow for daily GTA 6 moments\n#GTAVI #GTA6 #TheWeeknd #MyOnlyVice #OutNow #TheGameAwards"
+ },
+ {
+  "id": "miv_07_vice_city_night",
+  "start": 1.0,
+  "end": 26.0,
+  "layout": "blur",
+  "zoom": 1.35,
+  "hook": "Vice City at night|with the new GTA 6 song",
+  "caption": "Vice City at night hits different with this track 🌃 \"My Only Vice\" from GTA VI is OUT NOW\n\n🎵 My Only Vice (feat. The Weeknd) by Justice, The Weeknd, out now\nFollow for daily GTA 6 moments\n#GTAVI #GTA6 #TheWeeknd #MyOnlyVice #OutNow"
+ },
+ {
+  "id": "miv_08_walk_to_stage",
+  "start": 174.0,
+  "end": 200.0,
+  "layout": "crop",
+  "hook": "From GTA 6 straight|to the main stage",
+  "caption": "From the streets of Vice City to the main stage 🎤 The GTA VI song with The Weeknd is OUT NOW\n\n🎵 My Only Vice (feat. The Weeknd) by Justice, The Weeknd, out now\nFollow for daily GTA 6 moments\n#GTAVI #GTA6 #TheWeeknd #MyOnlyVice #OutNow"
  }
 ]
