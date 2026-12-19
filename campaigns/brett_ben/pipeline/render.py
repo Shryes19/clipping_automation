@@ -22,6 +22,11 @@ LAYOUTS = {
                   "[a]crop=550:326:0:0,scale=1080:640:flags=lanczos[cam];"
                   "[b]crop=910:1080:530:0,scale=1080:1280:flags=lanczos[game];"
                   "[cam][game]vstack=inputs=2,setsar=1"),
+    # Brett Fortnite streams (Dec 2026): facecam left-middle 536x296 at y=392, gameplay below
+    "brett_fn": dict(cap_y=1310, hook_y=596, vf="[0:v]split=2[a][b];"
+                  "[a]crop=536:296:0:392,scale=1080:596:flags=lanczos[cam];"
+                  "[b]crop=881:1080:540:0,scale=1080:1324:flags=lanczos[game];"
+                  "[cam][game]vstack=inputs=2,setsar=1"),
     # Ben: facecam top-left 435x245, gameplay below
     "ben_stream": dict(cap_y=1300, hook_y=608, vf="[0:v]split=2[a][b];"
                   "[a]crop=432:243:0:0,scale=1080:608:flags=lanczos[cam];"
