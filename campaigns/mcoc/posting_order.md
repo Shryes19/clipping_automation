@@ -5,5 +5,6 @@ Source: BloxClips MCOC Approved Footage (creator/official reposts) + own on-scre
 |---|------|-----------|------|----------------|
 | 1 | mcoc_01_mcu_tieins | 23 Dec 06:30 | Knew all 3? Yes / No way | Which MCU character should MCOC add next? 👇 |
 | 2 | mcoc_02_spider_ham | 23 Dec 20:30 | Would you main Spider-Ham? Yes / No | Hit-Monkey or Spider-Ham? 😭 |
-| 3 | mcoc_03_hulks | 23 Dec 23:30 | Best Hulk? Ragnarok / Maestro | Rank your top 3 Hulks 👇 |
-| 4 | mcoc_04_cooking | 24 Dec 06:30 | Who cooks harder? You / Your friend | Tag the friend who thinks they're cracked 😂 |
+| 3 | mcoc_03_hulks | DROPPED (BS: may be muted, copyrighted music) | | |
+| 4 | mcoc_04_cooking | 23 Dec 23:30 | Who cooks harder? You / Your friend | Tag the friend who thinks they're cracked 😂 |
+| 5 | mcoc_05_variants | 24 Dec 06:30 | Craziest variant? Venompool / Venom the Duck | Which variant should they add next? 👇 |
