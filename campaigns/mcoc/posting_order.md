@@ -7,4 +7,5 @@ Source: BloxClips MCOC Approved Footage (creator/official reposts) + own on-scre
 | 2 | mcoc_02_spider_ham | 23 Dec 20:30 | Would you main Spider-Ham? Yes / No | Hit-Monkey or Spider-Ham? 😭 |
 | 3 | mcoc_03_hulks | DROPPED (BS: may be muted, copyrighted music) | | |
 | 4 | mcoc_04_cooking | 23 Dec 23:30 | Who cooks harder? You / Your friend | Tag the friend who thinks they're cracked 😂 |
-| 5 | mcoc_05_variants | 24 Dec 06:30 | Craziest variant? Venompool / Venom the Duck | Which variant should they add next? 👇 |
+| 5 | mcoc_05_variants | DROPPED (BS: may be muted) | | |
+| 6 | mcoc_06_clutch | 24 Dec 06:30 | Would you have won? Easy / No chance | Rate this clutch out of 10 👇 |
