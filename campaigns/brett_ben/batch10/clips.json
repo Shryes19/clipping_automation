@@ -1,0 +1,172 @@
+[
+ {
+  "id": "brett_10_fake_cop_audi",
+  "words": "w_B.json",
+  "start": 66.0,
+  "end": 90.5,
+  "emoji": "💀",
+  "hook": [
+   [
+    [
+     "bro became a ",
+     0
+    ],
+    [
+     "FAKE COP",
+     1
+    ]
+   ],
+   [
+    [
+     "just to steal an Audi ",
+     0
+    ]
+   ]
+  ],
+  "sticker": [
+   "😐",
+   "the Audi driver",
+   77.5,
+   82.5
+  ],
+  "caption": "bro pulled him over just to rob him 💀 \"I just want to talk\" was a LIE 😭 are you stopping for this cop or nah?\n\ncredit: @brettliftsxp\nwatch live: twitch.tv/brettliftsxp\n#brettliftsxp #gta6 #gtavi #gaming"
+ },
+ {
+  "id": "brett_10_supercar_no_key",
+  "words": "w_C.json",
+  "start": 109.55,
+  "end": 127.4,
+  "emoji": "😭",
+  "hook": [
+   [
+    [
+     "stole a ",
+     0
+    ],
+    [
+     "SUPERCAR",
+     1
+    ]
+   ],
+   [
+    [
+     "he can't even start ",
+     0
+    ]
+   ]
+  ],
+  "sticker": [
+   "🚔",
+   "perfect timing",
+   119.5,
+   123.5
+  ],
+  "mute_caps": [
+   [
+    109,
+    111.5
+   ],
+   [
+    118.5,
+    129.4
+   ]
+  ],
+  "caption": "he picked the one car in the city he can't start 😭 and then the cops pulled up at the perfect time 💀 run or fight?\n\ncredit: @brettliftsxp\nwatch live: twitch.tv/brettliftsxp\n#brettliftsxp #gta6 #gtavi #gaming",
+  "fullcam": [
+   [
+    118.03,
+    118.83
+   ]
+  ]
+ },
+ {
+  "id": "brett_10_truck_upgrade",
+  "words": "w_A.json",
+  "start": 24.0,
+  "end": 52.0,
+  "emoji": "💀",
+  "hook": [
+   [
+    [
+     "flipped his truck and",
+     0
+    ]
+   ],
+   [
+    [
+     "called it an ",
+     0
+    ],
+    [
+     "UPGRADE ",
+     1
+    ]
+   ]
+  ],
+  "fullcam": [
+   [
+    33.78,
+    36.78
+   ]
+  ],
+  "sticker": [
+   "🧠",
+   "life hack",
+   30.5,
+   33.8
+  ],
+  "caption": "flipped his truck and got a better one in 10 seconds 💀 \"life gave me a brand new truck\" 😭 rate this upgrade 0-10\n\ncredit: @brettliftsxp\nwatch live: twitch.tv/brettliftsxp\n#brettliftsxp #gta6 #gtavi #gaming"
+ },
+ {
+  "id": "brett_10_bridge_wasted",
+  "words": "bridge.json",
+  "start": 0,
+  "end": 25.4,
+  "emoji": "💀",
+  "hook": [
+   [
+    [
+     "all he had to do was",
+     0
+    ]
+   ],
+   [
+    [
+     "cross ",
+     0
+    ],
+    [
+     "ONE BRIDGE ",
+     1
+    ]
+   ]
+  ],
+  "sticker": [
+   "🔫",
+   "gun won't shoot",
+   5.2,
+   9.6
+  ],
+  "mute_caps": [
+   [
+    20.05,
+    21.9
+   ],
+   [
+    23.6,
+    26
+   ]
+  ],
+  "caption": "all he had to do was cross one bridge 💀 gun won't shoot, half a car and the whole road wants him gone 😭 are you making it across?\n\ncredit: @brettliftsxp\nwatch live: twitch.tv/brettliftsxp\n#brettliftsxp #gta6 #gtavi #gaming",
+  "parts": [
+   [
+    419.4,
+    437.8
+   ],
+   [
+    456.5,
+    463.5
+   ]
+  ]
+ }
+]
